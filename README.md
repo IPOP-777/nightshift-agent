@@ -113,7 +113,7 @@ Morning report filenames and JSONL filenames use the UTC date. The night-run log
 - **Marker scanning** covers common source extensions, skips generated/vendor/run directories, and reports age as `unknown`; no blame or history aging is computed.
 - **Docs drift** checks relative links and inline-code paths in `README.md` only. External URLs are not fetched, and code-fenced commands are ignored.
 - **Model dependency**: the optional summaries need the local proxy at `http://127.0.0.1:8000/v1` (or `MODEL_BASE_URL`). If the proxy is down or returns an error, patrol records `model-summary` as skipped and the morning report falls back to a deterministic paragraph. The dummy key in [.env.example](.env.example) is for the local proxy only.
-- **SonarQube Cloud is pending**: OAuth and the quality-gate connection are not set up yet, so there are no SonarQube quality-gate results for this repository. No badges or claims are shown for it.
+- **SonarQube Cloud**: quality gate **Passed** on main — https://sonarcloud.io/project/overview?id=IPOP-777_nightshift-agent
 
 ## AI tools disclosure
 
