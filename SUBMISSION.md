@@ -11,7 +11,7 @@
   restarted several times overnight and the crew resumed each time (gaps are
   honest, no fabricated log lines).
 - GitHub repo: https://github.com/IPOP-777/nightshift-agent
-- SonarQube Cloud: <PLACEHOLDER - repo owner must import at sonarcloud.io>
+- SonarQube Cloud: https://sonarcloud.io/project/overview?id=IPOP-777_nightshift-agent
 - Demo video: <PLACEHOLDER - demo.mp4 (170s) needs upload, e.g. YouTube/Loom>
 - Team: IPOP (solo)
 - Other AI tools used: Muse (orchestration), OpenCode Go / DeepSeek V4.1 Flash (model)
