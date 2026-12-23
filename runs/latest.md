@@ -1,26 +1,26 @@
-# Night Shift Patrol - 2026-12-23T16:02:38.960Z
+# Night Shift Patrol - 2026-12-23T16:03:41.894Z
 
-- Patrol ID: patrol-my0bmxi9-7f747d6d
-- Started: 2026-12-23T16:02:35.169Z
-- Finished: 2026-12-23T16:02:38.960Z
-- Model summary: done
+- Patrol ID: patrol-my0bocuk-24fe8736
+- Started: 2026-12-23T16:03:41.708Z
+- Finished: 2026-12-23T16:03:41.894Z
+- Model summary: skipped (disabled by --no-model)
 
 ## Summary
 
-Patrol summary: Git repo on `master`, 5 dirty files; latest commit `25a6bb4` (Night Shift Repo Crew, 2026-12-23). Todos: 0. Docs drift: OK — 14 links checked across 6 files, 0 broken. Issues: 1 total, not seeded — `issues/001-example.md`, “Example issue: review README quickstart wording,” labeled `triage, docs`. No fixes or actions reported.
+Deterministic summary: branch master, 6 dirty file(s); 0 source marker(s), 0 broken README reference(s), 1 issue(s) to triage.
 
 ## Checkpoint steps
 
-- git: done at 2026-12-23T16:02:35.311Z
-- todos: done at 2026-12-23T16:02:35.335Z
-- docs-drift: done at 2026-12-23T16:02:35.344Z
-- issues: done at 2026-12-23T16:02:35.346Z
-- model-summary: done at 2026-12-23T16:02:38.960Z
+- git: done at 2026-12-23T16:03:41.867Z
+- todos: done at 2026-12-23T16:03:41.887Z
+- docs-drift: done at 2026-12-23T16:03:41.892Z
+- issues: done at 2026-12-23T16:03:41.893Z
+- model-summary: skipped at 2026-12-23T16:03:41.893Z
 
 ## Git
 
 - Branch: master
-- Dirty files: 5
+- Dirty files: 6
 - Last commit: 25a6bb4 Night Shift Repo Crew: Tirion-built patrol, Omega scaffold, morning report (2026-12-23T08:05:14+00:00)
 
 ## Source markers

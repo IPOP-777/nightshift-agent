@@ -51,3 +51,26 @@
   model-summary skipped this round (proxy upstream unreachable at restart).
   Hourly patrols continue to ~01:33 CST, before 02:29 deadline.
 - Scheduled checks: 22:10 run/repo check, 01:40 collect logs + submission prep.
+
+## Update 2026-12-24 00:05 CST (closing sprint)
+- Night run found dead again (last patrol 22:10 CST); restarted 00:02 CST,
+  patrol completed with model-summary done. Hourly patrols continue.
+  Run span from first start 16:05 CST exceeds 6h elapsed with honest gaps
+  from VM restarts; no fabricated logs.
+- GitHub token verified: GET repo 200, public, push permission true.
+  Empty repo initialized via Contents API (0dbdadd), then full project
+  pushed via Git Data API: commit ad69d982b6a8e97fffb9305d342d6a4a17326beb
+  (42 files, secret-pattern grep clean, usage-ledger excluded).
+  Repo: https://github.com/IPOP-777/nightshift-agent
+- sonar-project.properties added and pushed. SonarQube Cloud still needs
+  repo owner: sonarcloud.io -> GitHub login (IPOP-777) -> import
+  IPOP-777/nightshift-agent -> wait quality gate on main -> paste URL
+  into SUBMISSION.md.
+- Demo video: demo.mp4, 170s, 5 slides per docs/demo-pull-the-plug.md
+  (problem, Tirion build, Omega run, pull-the-plug, morning report).
+  Needs upload by user; link placeholder in SUBMISSION.md.
+- SUBMISSION.md draft written (project, repo, placeholders, Tirion/Omega
+  feedback). NOT submitted; awaiting user confirmation.
+- Remaining: SonarQube owner OAuth + quality gate, video upload,
+  01:40 collect final logs + morning report + final push, user confirms
+  submission before 02:29 CST.
