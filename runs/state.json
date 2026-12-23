@@ -1,0 +1,65 @@
+{
+  "patrolId": "patrol-my0bmxi9-7f747d6d",
+  "startedAt": "2026-12-23T16:02:35.169Z",
+  "steps": {
+    "git": {
+      "status": "done",
+      "at": "2026-12-23T16:02:35.311Z",
+      "result": {
+        "isRepo": true,
+        "branch": "master",
+        "dirtyFiles": 5,
+        "lastCommit": "25a6bb4 Night Shift Repo Crew: Tirion-built patrol, Omega scaffold, morning report (2026-12-23T08:05:14+00:00)"
+      }
+    },
+    "todos": {
+      "status": "done",
+      "at": "2026-12-23T16:02:35.335Z",
+      "result": {
+        "count": 0,
+        "byAge": {
+          "unknown": 0
+        },
+        "items": []
+      }
+    },
+    "docs-drift": {
+      "status": "done",
+      "at": "2026-12-23T16:02:35.344Z",
+      "result": {
+        "ok": true,
+        "linksChecked": 14,
+        "filesChecked": 6,
+        "broken": []
+      }
+    },
+    "issues": {
+      "status": "done",
+      "at": "2026-12-23T16:02:35.346Z",
+      "result": {
+        "seeded": false,
+        "count": 1,
+        "items": [
+          {
+            "file": "issues/001-example.md",
+            "title": "Example issue: review README quickstart wording",
+            "labels": [
+              "triage",
+              "docs"
+            ],
+            "labelsLine": "triage, docs"
+          }
+        ]
+      }
+    },
+    "model-summary": {
+      "status": "done",
+      "at": "2026-12-23T16:02:38.960Z",
+      "result": {
+        "model": "deepseek-v4.1-flash",
+        "summary": "Patrol summary: Git repo on `master`, 5 dirty files; latest commit `25a6bb4` (Night Shift Repo Crew, 2026-12-23). Todos: 0. Docs drift: OK — 14 links checked across 6 files, 0 broken. Issues: 1 total, not seeded — `issues/001-example.md`, “Example issue: review README quickstart wording,” labeled `triage, docs`. No fixes or actions reported.",
+        "wordCount": 52
+      }
+    }
+  }
+}

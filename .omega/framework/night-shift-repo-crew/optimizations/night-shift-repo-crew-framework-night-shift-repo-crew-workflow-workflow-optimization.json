@@ -1,0 +1,43 @@
+{
+  "agents": [
+    "../agents/night-shift-repo-crew.json"
+  ],
+  "candidates": [
+    {
+      "agents": [
+        "../agents/night-shift-repo-crew.json"
+      ],
+      "description": "Baseline candidate generated from a code-first Omega workflow.",
+      "id": "night-shift-repo-crew-workflow-baseline",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "bundleId": "night-shift-repo-crew-framework",
+            "role": "baseline",
+            "workflowId": "night-shift-repo-crew-workflow"
+          }
+        }
+      },
+      "workflow": "../workflows/night-shift-repo-crew-workflow.json"
+    }
+  ],
+  "constraints": {
+    "maxFailedSuites": 0,
+    "minImprovement": 0,
+    "minScore": 1,
+    "requireAllPassed": true
+  },
+  "id": "night-shift-repo-crew-framework-night-shift-repo-crew-workflow-workflow-optimization",
+  "metadata": {
+    "omega": {
+      "framework": {
+        "bundleId": "night-shift-repo-crew-framework",
+        "optimizer": "workflow",
+        "workflowId": "night-shift-repo-crew-workflow"
+      }
+    }
+  },
+  "workflowEvalSuites": [
+    "../workflow-evals/night-shift-repo-crew-framework-night-shift-repo-crew-workflow-workflow-eval.json"
+  ]
+}

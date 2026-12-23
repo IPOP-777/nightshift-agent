@@ -1,0 +1,11 @@
+# Tirion workspace settings for Night Shift build.
+# Model route: Tirion -> local proxy 127.0.0.1:8000 (vllm preset) -> OpenCode Go
+# DeepSeek V4.1 Flash. The proxy injects the credential; no key stored here.
+[provider_profiles.vllm.authentication.primary]
+source = "none"
+
+[model_profiles.nightshift]
+provider_profile = "vllm"
+base_model = "deepseek-v4.1-flash"
+input_usd_per_mtok = 0.15
+output_usd_per_mtok = 0.60

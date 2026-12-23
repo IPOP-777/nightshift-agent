@@ -1,0 +1,79 @@
+[2026-12-23T08:03:11Z] night-run start: hours=1 pid=4379 model_base_url=http://127.0.0.1:8000/v1 model=deepseek-v4.1-flash
+[2026-12-23T08:03:11Z] proxy reminder: confirm the local proxy is listening at http://127.0.0.1:8000/v1
+[2026-12-23T08:03:11Z] patrol #1 start: node scripts/patrol.mjs --resume
+[2026-12-23T08:03:12Z] [patrol] previous patrol patrol-mxzui5cc-5aa0e0f1 is complete; starting a new patrol
+[2026-12-23T08:03:12Z] [patrol] patrol-mxzuifpy-e4ae5c7a started at 2026-12-23T08:03:12.023Z
+[2026-12-23T08:03:12Z] [patrol] git: done
+[2026-12-23T08:03:12Z] [patrol] todos: done
+[2026-12-23T08:03:12Z] [patrol] docs-drift: done
+[2026-12-23T08:03:12Z] [patrol] issues: done
+[2026-12-23T08:03:15Z] [patrol] model-summary: done
+[2026-12-23T08:03:15Z] [patrol] summary: Overnight patrol found no Git repository (branch: none, dirty files: 0, last commit: none). There are 0 todos (0 unknown-age) and 0 broken documentation links; docs drift passed after checking 14 links across 6 files. One issue exists (not seeded): `issues/001-example.md`, titled “Example issue: review README quickstart wording,” with labels `triage` and `
+[2026-12-23T08:03:15Z] [patrol] wrote runs/2026-12-23.jsonl and runs/latest.md
+[2026-12-23T08:03:15Z] patrol #1 exit=0 duration=4s
+[2026-12-23T08:03:20Z] night-run stopped by SIGTERM: completed 1 patrol(s); checkpoint kept in runs/state.json
+[2026-12-23T08:05:16Z] night-run start: hours=6 pid=4919 model_base_url=http://127.0.0.1:8000/v1 model=deepseek-v4.1-flash
+[2026-12-23T08:05:16Z] proxy reminder: confirm the local proxy is listening at http://127.0.0.1:8000/v1
+[2026-12-23T08:05:16Z] patrol #1 start: node scripts/patrol.mjs --resume
+[2026-12-23T08:05:16Z] [patrol] previous patrol patrol-mxzukf64-dd7c7bf6 is complete; starting a new patrol
+[2026-12-23T08:05:16Z] [patrol] patrol-mxzul3xh-573d143b started at 2026-12-23T08:05:16.710Z
+[2026-12-23T08:05:16Z] [patrol] git: done
+[2026-12-23T08:05:16Z] [patrol] todos: done
+[2026-12-23T08:05:16Z] [patrol] docs-drift: done
+[2026-12-23T08:05:16Z] [patrol] issues: done
+[2026-12-23T08:05:20Z] [patrol] model-summary: done
+[2026-12-23T08:05:20Z] [patrol] summary: Patrol summary: Repository is on branch `master` with 1 dirty file. Latest commit: `25a6bb4` (“Night Shift Repo Crew: Tirion-built patrol, Omega scaffold, morning report”). Todos: 0 items. Docs drift: OK — 14 links checked across 6 files, 0 broken. Issues: 1 item, not seeded — `issues/001-example.md`, “Example issue: review README quickstart wording,” labeled `triage, docs`.
+[2026-12-23T08:05:20Z] [patrol] wrote runs/2026-12-23.jsonl and runs/latest.md
+[2026-12-23T08:05:20Z] patrol #1 exit=0 duration=4s
+[2026-12-23T09:57:27Z] night-run start: hours=6 pid=1876 model_base_url=http://127.0.0.1:8000/v1 model=deepseek-v4.1-flash
+[2026-12-23T09:57:27Z] proxy reminder: confirm the local proxy is listening at http://127.0.0.1:8000/v1
+[2026-12-23T09:57:27Z] patrol #1 start: node scripts/patrol.mjs --resume
+[2026-12-23T09:57:27Z] [patrol] previous patrol patrol-mxzul3xh-573d143b is complete; starting a new patrol
+[2026-12-23T09:57:27Z] [patrol] patrol-mxzyldf7-9d0c13d8 started at 2026-12-23T09:57:27.475Z
+[2026-12-23T09:57:27Z] [patrol] git: done
+[2026-12-23T09:57:27Z] [patrol] todos: done
+[2026-12-23T09:57:27Z] [patrol] docs-drift: done
+[2026-12-23T09:57:27Z] [patrol] issues: done
+[2026-12-23T09:57:30Z] [patrol] model-summary: done
+[2026-12-23T09:57:30Z] [patrol] summary: Repository patrol summary: Git repo present on `master`, with 5 dirty files. Last commit `25a6bb4` is “Night Shift Repo Crew: Tirion-built patrol, Omega scaffold, morning report” dated 2026-12-23T08:05:14+00:00. Todos: 0. Docs drift: OK — 14 links checked across 6 files, 0 broken. Issues: 1 total, not seeded; `issues/001-example.md`, “Example issue: review README quickstart wording,” labeled `triage, docs`. No other findings.
+[2026-12-23T09:57:30Z] [patrol] wrote runs/2026-12-23.jsonl and runs/latest.md
+[2026-12-23T09:57:30Z] patrol #1 exit=0 duration=3s
+[2026-12-23T12:33:27Z] night-run start: hours=6 pid=2302 model_base_url=http://127.0.0.1:8000/v1 model=deepseek-v4.1-flash
+[2026-12-23T12:33:27Z] proxy reminder: confirm the local proxy is listening at http://127.0.0.1:8000/v1
+[2026-12-23T12:33:27Z] patrol #1 start: node scripts/patrol.mjs --resume
+[2026-12-23T12:33:27Z] [patrol] previous patrol patrol-mxzyldf7-9d0c13d8 is complete; starting a new patrol
+[2026-12-23T12:33:27Z] [patrol] patrol-my045zr9-c4b630ef started at 2026-12-23T12:33:27.622Z
+[2026-12-23T12:33:27Z] [patrol] git: done
+[2026-12-23T12:33:27Z] [patrol] todos: done
+[2026-12-23T12:33:27Z] [patrol] docs-drift: done
+[2026-12-23T12:33:27Z] [patrol] issues: done
+[2026-12-23T12:33:28Z] [patrol] model-summary: skipped
+[2026-12-23T12:33:28Z] [patrol] summary: Deterministic summary: branch master, 5 dirty file(s); 0 source marker(s), 0 broken README reference(s), 1 issue(s) to triage.
+[2026-12-23T12:33:28Z] [patrol] wrote runs/2026-12-23.jsonl and runs/latest.md
+[2026-12-23T12:33:28Z] patrol #1 exit=0 duration=1s
+[2026-12-23T14:10:42Z] night-run start: hours=6 pid=1720 model_base_url=http://127.0.0.1:8000/v1 model=deepseek-v4.1-flash
+[2026-12-23T14:10:42Z] proxy reminder: confirm the local proxy is listening at http://127.0.0.1:8000/v1
+[2026-12-23T14:10:42Z] patrol #1 start: node scripts/patrol.mjs --resume
+[2026-12-23T14:10:42Z] [patrol] previous patrol patrol-my045zr9-c4b630ef is complete; starting a new patrol
+[2026-12-23T14:10:42Z] [patrol] patrol-my07n2as-bed0d9b0 started at 2026-12-23T14:10:42.916Z
+[2026-12-23T14:10:43Z] [patrol] git: done
+[2026-12-23T14:10:43Z] [patrol] todos: done
+[2026-12-23T14:10:43Z] [patrol] docs-drift: done
+[2026-12-23T14:10:43Z] [patrol] issues: done
+[2026-12-23T14:10:45Z] [patrol] model-summary: done
+[2026-12-23T14:10:45Z] [patrol] summary: Overnight patrol summary (branch `master`, repo confirmed): - **Git:** 5 dirty files; latest commit `25a6bb4` — "Night Shift Repo Crew: Tirion-built patrol, Omega scaffold, morning report" (2026-12-23T08:05:14+00:00). - **Todos:** 0 open items. - **Docs drift:** OK — 14 links checked across 6 files, 0 broken. - **Issues:** 1 tracked (`issues/001-example.md`, "Example issue: review README quickstart wording", labels: triage, docs); seeded = false. No broken links or todo backlog; the only open issue is the example docs item. Five uncommitted files remain alongside the listed commit.
+[2026-12-23T14:10:45Z] [patrol] wrote runs/2026-12-23.jsonl and runs/latest.md
+[2026-12-23T14:10:46Z] patrol #1 exit=0 duration=3s
+[2026-12-23T16:02:35Z] night-run start: hours=6 pid=2730 model_base_url=http://127.0.0.1:8000/v1 model=deepseek-v4.1-flash
+[2026-12-23T16:02:35Z] proxy reminder: confirm the local proxy is listening at http://127.0.0.1:8000/v1
+[2026-12-23T16:02:35Z] patrol #1 start: node scripts/patrol.mjs --resume
+[2026-12-23T16:02:35Z] [patrol] previous patrol patrol-my07n2as-bed0d9b0 is complete; starting a new patrol
+[2026-12-23T16:02:35Z] [patrol] patrol-my0bmxi9-7f747d6d started at 2026-12-23T16:02:35.169Z
+[2026-12-23T16:02:35Z] [patrol] git: done
+[2026-12-23T16:02:35Z] [patrol] todos: done
+[2026-12-23T16:02:35Z] [patrol] docs-drift: done
+[2026-12-23T16:02:35Z] [patrol] issues: done
+[2026-12-23T16:02:38Z] [patrol] model-summary: done
+[2026-12-23T16:02:38Z] [patrol] summary: Patrol summary: Git repo on `master`, 5 dirty files; latest commit `25a6bb4` (Night Shift Repo Crew, 2026-12-23). Todos: 0. Docs drift: OK — 14 links checked across 6 files, 0 broken. Issues: 1 total, not seeded — `issues/001-example.md`, “Example issue: review README quickstart wording,” labeled `triage, docs`. No fixes or actions reported.
+[2026-12-23T16:02:38Z] [patrol] wrote runs/2026-12-23.jsonl and runs/latest.md
+[2026-12-23T16:02:38Z] patrol #1 exit=0 duration=3s
